@@ -1,0 +1,10 @@
+# Insurance RAG Assistant dependencies
+# Install with: pip install -r requirements.txt
+
+pypdf
+ollama
+chromadb
+
+# Microsoft Agent Framework Ollama integration (currently pre-release)
+--pre
+agent-framework-ollama

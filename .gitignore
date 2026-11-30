@@ -1,0 +1,15 @@
+agent-venv/
+venv/
+.env
+
+__pycache__/
+*.pyc
+
+documents/
+extracted/
+vector_db/
+
+.vscode/
+
+.DS_Store
+Thumbs.db

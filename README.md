@@ -1,3 +1,5 @@
+### The entire project uses the local agent Ollama to create a RAG model that can analyze your PDFs to reply to your queries.(You don't need an API key to use this)
+
 """
 Step 1:edit the main path 
 

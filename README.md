@@ -24,7 +24,7 @@ Step 5:run the following files in the given order (using python 'file_name'.py)
 
 What components does the project use?
 
-1.ollama-qwen3:4b (local AI agent)
+1.ollama-qwen3:4b (local LLM)
 
 2.chromadb (local db)
 

@@ -2,7 +2,7 @@ import json
 import re
 from pathlib import Path
 
-BASE_DIR = Path(r"C:\Users\Henishma\Computer_vision\agent\learn\RAG")
+BASE_DIR = Path(r"base_path")
 
 # Input and output files
 INPUT_PATH = BASE_DIR / "extracted" / "extracted_text.txt"

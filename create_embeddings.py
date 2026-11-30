@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import ollama
 
-BASE_DIR = Path(r"C:\Users\Henishma\Computer_vision\agent\learn\RAG")
+BASE_DIR = Path(r"base_path")
 INPUT_PATH = BASE_DIR / "extracted" / "chunks.json"
 OUTPUT_PATH = BASE_DIR / "extracted" / "embeddings.json"
 EMBEDDING_MODEL="nomic-embed-text"

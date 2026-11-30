@@ -12,16 +12,25 @@ Step 4:download the required dependencies using 'pip install -r requirements.txt
 Step 5:run the following files in the given order (using python 'file_name'.py)
 
 1.extract_pdf.py
+
 2.chunk_text.py
+
 3.create_embeddings.py
+
 4.vector_store.py
+
 5.reg_agent.py
 
 
 What components does the project use?
 
 1.ollama-qwen3:4b (local AI agent)
+
 2.chromadb (local db)
+
 3.pypdf
+
 4.agent-framework
+
+5.nomic-embed-text (used for embedding)
 """
